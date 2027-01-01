@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinula Sanumitha — Developer, Videographer &amp; Editor</title>
+  <meta name="description" content="Official portfolio and digital hub of Dinula Sanumitha. Developer, Founder of Dinuzz Tech Solutions, and Videographer & Editor for Rush Editz based in Ambalangoda, Sri Lanka.">
+  <meta name="author" content="Dinula Sanumitha">
+
+  <!-- Social Sharing / Open Graph -->
+  <meta property="og:title" content="Dinula Sanumitha — Developer &amp; Creative Editor">
+  <meta property="og:description" content="Founder of Dinuzz Tech Solutions. Videographer & Editor at Rush Editz. Building web apps, APKs, and visual content.">
+  <meta property="og:image" content="https://drive.google.com/uc?export=view&id=1zz0PXsTGJaGEcNgJsf5NgbOH0F7ejjl1">
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Google Knowledge Graph / Person Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Dinula Sanumitha",
+    "image": "https://drive.google.com/uc?export=view&id=1zz0PXsTGJaGEcNgJsf5NgbOH0F7ejjl1",
+    "jobTitle": "Developer, Videographer & Editor",
+    "description": "Developer, Founder of Dinuzz Tech Solutions, and Videographer & Editor for Rush Editz.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ambalangoda",
+      "addressCountry": "LK"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+94-77-609-3370",
+      "contactType": "customer service",
+      "availableLanguage": ["en", "si"]
+    },
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "name": "Dinuzz Tech Solutions",
+        "url": "https://dinuzz-tech-solutions.ai.studio/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Rush Editz",
+        "url": "https://www.tiktok.com/@rush_editzlk"
+      }
+    ],
+    "sameAs": [
+      "https://dinuzz-tech-solutions.ai.studio/",
+      "https://dinuzzstore.ai.studio/",
+      "https://clearlife.ai.studio/",
+      "https://dharmasoka.ai.studio/",
+      "https://12a-clz.ai.studio/",
+      "https://www.youtube.com/@code.thonix",
+      "https://www.tiktok.com/@its_dinuzz",
+      "https://www.tiktok.com/@rush_editzlk",
+      "https://www.instagram.com/dinula_sanumitha/",
+      "https://web.facebook.com/profile.php?id=61577130272193",
+      "https://wa.me/94776093370"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --surface: rgba(15, 23, 42, 0.62);
+      --surface-hover: rgba(30, 41, 59, 0.78);
+      --border: rgba(255, 255, 255, 0.14);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.16);
+      --whatsapp: #22c55e;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Animated Moving Gradient Background */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: linear-gradient(-45deg, #070b14, #0f172a, #1e1b4b, #0c4a6e, #0f172a, #312e81);
+      background-size: 400% 400%;
+      animation: gradientMove 14s ease infinite;
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Navigation */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(7, 11, 20, 0.55);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 64px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      flex-wrap: wrap-reverse;
+    }
+
+    .hero-content {
+      flex: 1 1 420px;
+    }
+
+    .hero-image-wrap {
+      flex: 0 0 auto;
+      position: relative;
+    }
+
+    .hero-avatar {
+      width: 210px;
+      height: 210px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(56, 189, 248, 0.7);
+      box-shadow: 0 0 36px rgba(56, 189, 248, 0.35), 0 12px 30px rgba(0, 0, 0, 0.45);
+      display: block;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 8px var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 5vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      max-width: 600px;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 22px;
+      border-radius: 10px;
+      font-size: 0.94rem;
+      font-weight: 600;
+      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #070b14;
+    }
+
+    .btn-primary:hover {
+      background: #7dd3fc;
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: #052e16;
+    }
+
+    .btn-whatsapp:hover {
+      background: #4ade80;
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: rgba(255, 255, 255, 0.35);
+      transform: translateY(-2px);
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    section h2 {
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 28px;
+    }
+
+    /* Roles / About Grid */
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+
+    .role-card {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .role-card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .role-meta {
+      font-size: 0.85rem;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .role-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 16px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(56, 189, 248, 0.5);
+      background: var(--surface-hover);
+    }
+
+    .project-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: rgba(255, 255, 255, 0.08);
+      padding: 3px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .project-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+
+    .project-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .project-link {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Social Links */
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+    }
+
+    .social-card {
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .social-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.5);
+      background: var(--surface-hover);
+    }
+
+    .social-platform {
+      font-weight: 600;
+      font-size: 0.95rem;
+      display: block;
+    }
+
+    .social-handle {
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 48px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 720px) {
+      .hero {
+        padding: 56px 0 48px;
+        justify-content: center;
+        text-align: center;
+      }
+      .hero-actions {
+        justify-content: center;
+      }
+      .hero-avatar {
+        width: 170px;
+        height: 170px;
+      }
+      .nav-links {
+        gap: 14px;
+        font-size: 0.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="#" class="brand">Dinuzz<span>.</span></a>
+      <div class="nav-links">
+        <a href="#roles">Roles</a>
+        <a href="#projects">Projects</a>
+        <a href="#connect">Connect</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <header class="hero">
+      <div class="hero-content">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Ambalangoda, Sri Lanka
+        </div>
+        <h1>Dinula Sanumitha</h1>
+        <p>
+          Developer, Founder of <strong>Dinuzz Tech Solutions</strong>, and Videographer &amp; Editor for <strong>Rush Editz</strong>. I design web applications, Android APKs, and engaging visual content.
+        </p>
+        <div class="hero-actions">
+          <a href="https://wa.me/94776093370" target="_blank" rel="noopener" class="btn-whatsapp">Contact on WhatsApp</a>
+          <a href="#projects" class="btn-primary">View Projects</a>
+          <a href="#connect" class="btn-secondary">Connect Online</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img
+          src="https://drive.google.com/thumbnail?id=1zz0PXsTGJaGEcNgJsf5NgbOH0F7ejjl1&sz=w800"
+          alt="Dinula Sanumitha"
+          class="hero-avatar"
+        />
+      </div>
+    </header>
+
+    <section id="roles">
+      <div class="section-label">Experience &amp; Focus</div>
+      <h2>What I Do</h2>
+      <div class="roles-grid">
+        <div class="role-card">
+          <h3>Dinuzz Tech Solutions</h3>
+          <span class="role-meta">Founder &amp; Developer</span>
+          <p>Building custom web applications, mobile tools, and digital platforms tailored for education, utility, and everyday use.</p>
+        </div>
+        <div class="role-card">
+          <h3>Rush Editz</h3>
+          <span class="role-meta">Videographer &amp; Editor</span>
+          <p>Capturing footage and editing high-retention short-form videos and creative edits for the Rush Editz team.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-label">Selected Work</div>
+      <h2>Websites &amp; Apps</h2>
+      <div class="projects-grid">
+        <a href="https://dinuzz-tech-solutions.ai.studio/" target="_blank" rel="noopener" class="project-card">
+          <div>
+            <span class="project-tag">Studio Hub</span>
+            <h3>Dinuzz Tech Solutions</h3>
+            <p>The official platform showcasing development services, apps, and technology solutions.</p>
+          </div>
+          <span class="project-link">Visit website &rarr;</span>
+        </a>
+
+        <a href="https://dinuzzstore.ai.studio/" target="_blank" rel="noopener" class="project-card">
+          <div>
+            <span class="project-tag">App Store</span>
+            <h3>Dinuzz Store</h3>
+            <p>A dedicated APK store distributing Android applications built and maintained by Dinula Sanumitha.</p>
+          </div>
+          <span class="project-link">Open store &rarr;</span>
+        </a>
+
+        <a href="https://clearlife.ai.studio/" target="_blank" rel="noopener" class="project-card">
+          <div>
+            <span class="project-tag">Health &amp; Utility</span>
+            <h3>ClearLife</h3>
+            <p>A web application designed to help users track, reduce, and overcome cigarette addiction.</p>
+          </div>
+          <span class="project-link">Open app &rarr;</span>
+        </a>
+
+        <a href="https://dharmasoka.ai.studio/" target="_blank" rel="noopener" class="project-card">
+          <div>
+            <span class="project-tag">Education</span>
+            <h3>Dharmasoka Portal</h3>
+            <p>A custom web portal developed for Dharmasoka College.</p>
+          </div>
+          <span class="project-link">Visit portal &rarr;</span>
+        </a>
+
+        <a href="https://12a-clz.ai.studio/" target="_blank" rel="noopener" class="project-card">
+          <div>
+            <span class="project-tag">Community</span>
+            <h3>12A Class Hub</h3>
+            <p>An organized online space built specifically for the Class 12A community.</p>
+          </div>
+          <span class="project-link">Visit hub &rarr;</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="connect">
+      <div class="section-label">Online Presence</div>
+      <h2>Channels &amp; Profiles</h2>
+      <div class="social-grid">
+        <a href="https://wa.me/94776093370" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">WhatsApp</span>
+          <span class="social-handle">077 609 3370</span>
+        </a>
+        <a href="https://www.youtube.com/@code.thonix" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">YouTube</span>
+          <span class="social-handle">@code.thonix</span>
+        </a>
+        <a href="https://www.tiktok.com/@its_dinuzz" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">TikTok (Personal)</span>
+          <span class="social-handle">@its_dinuzz</span>
+        </a>
+        <a href="https://www.tiktok.com/@rush_editzlk" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">TikTok (Team)</span>
+          <span class="social-handle">@rush_editzlk</span>
+        </a>
+        <a href="https://www.instagram.com/dinula_sanumitha/" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">Instagram</span>
+          <span class="social-handle">@dinula_sanumitha</span>
+        </a>
+        <a href="https://web.facebook.com/profile.php?id=61577130272193" target="_blank" rel="noopener" class="social-card">
+          <span class="social-platform">Facebook</span>
+          <span class="social-handle">Dinula Sanumitha</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      &copy; 2027 Dinula Sanumitha &middot; Dinuzz Tech Solutions &middot; Rush Editz &middot; WhatsApp: 077 609 3370
+    </div>
+  </footer>
+</body>
+</html>
